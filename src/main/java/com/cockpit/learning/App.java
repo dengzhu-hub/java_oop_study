@@ -1,11 +1,32 @@
 package com.cockpit.learning;
 
 import java.time.DateTimeException;
+import java.util.ArrayList;
 
 public class App {
 
 
     public static void main(String[] args) {
+
+
+
+
+         ArrayList<DashBoardWidget> widgets = new ArrayList<>();
+         widgets.add(new LocalTimeDisplay());
+         widgets.add(new BatteryDisplay(15));
+         widgets.add(new SpeedDisplay(120));
+        System.out.println("=== 座舱仪表盘开始刷新 ===");
+        for (DashBoardWidget widget : widgets) {
+            System.out.println(widget.render());
+        }
+          System.out.println("==========================");
+
+
+
+
+
+
+
         int age = 12;
 
         LocalTimeDisplay nowClock = new LocalTimeDisplay();
