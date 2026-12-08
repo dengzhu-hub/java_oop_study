@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Cockpit Java Lab",
+      "request": "launch",
+      "mainClass": "com.cockpit.learning.App",
+      "projectName": "cockpit-java-lab"
+    }
+  ]
+}
